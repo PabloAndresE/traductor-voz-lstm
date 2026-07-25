@@ -1,0 +1,30 @@
+# Artefactos entrenados (grandes; se generan al correr el notebook)
+*.pt
+*.model
+*.vocab
+
+# Datos descargados / intermedios
+spa-eng.zip
+spa.txt
+corpus_es.txt
+corpus_en.txt
+_about.txt
+
+# Audio temporal
+*.wav
+*.webm
+*.mp3
+
+# Salidas
+curvas_loss.png
+attention.png
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Sistema
+.DS_Store

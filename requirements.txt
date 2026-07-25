@@ -1,0 +1,10 @@
+torch
+numpy
+sentencepiece
+transformers
+sacremoses
+sacrebleu
+faster-whisper
+soundfile
+matplotlib
+gradio
